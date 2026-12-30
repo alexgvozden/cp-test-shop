@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" width="220" height="160" role="img" aria-label="Coffee bags and tea tins lined up on a wooden shelf">
+<rect width="220" height="160" rx="16" fill="#f6ecd8"/>
+<rect x="0" y="124" width="220" height="36" rx="0" fill="#e3d2b6"/>
+<rect x="0" y="124" width="220" height="6" fill="#cbb692"/>
+<!-- coffee bag -->
+<g transform="translate(22 30)">
+  <rect x="0" y="0" width="46" height="94" rx="6" fill="#55684c"/>
+  <path d="M0 8C0 3 3 0 8 0h30c5 0 8 3 8 8v6H0z" fill="#44543c"/>
+  <rect x="7" y="26" width="32" height="46" rx="4" fill="#f6ecd8"/>
+  <circle cx="23" cy="46" r="10" fill="#c25a2a"/>
+  <rect x="12" y="60" width="22" height="4" rx="2" fill="#44543c" opacity=".45"/>
+</g>
+<!-- tea tin -->
+<g transform="translate(84 54)">
+  <rect x="0" y="0" width="44" height="70" rx="6" fill="#e0873f"/>
+  <rect x="0" y="0" width="44" height="12" rx="4" fill="#b9651f"/>
+  <rect x="8" y="24" width="28" height="30" rx="4" fill="#fbe9c8"/>
+  <path d="M22 30c4 5 6 8 6 12a6 6 0 0 1-12 0c0-4 2-7 6-12z" fill="#55684c"/>
+</g>
+<!-- mug -->
+<g transform="translate(146 76)">
+  <rect x="0" y="8" width="44" height="40" rx="6" fill="#3f2f24"/>
+  <path d="M44 16c12 0 12 20 0 20" fill="none" stroke="#3f2f24" stroke-width="6"/>
+  <path d="M8 24c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="#e0873f" stroke-width="3" stroke-linecap="round"/>
+</g>
+<!-- sprig -->
+<path d="M184 118c8-16 18-26 30-30" fill="none" stroke="#6d8263" stroke-width="3" stroke-linecap="round"/>
+<path d="M196 104c-2-9 2-15 11-18 2 8-2 15-11 18z" fill="#6d8263"/>
+<path d="M206 94c2-8 8-12 16-12 0 8-5 13-16 12z" fill="#55684c"/>
+</svg>

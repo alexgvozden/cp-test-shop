@@ -14,3 +14,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Queued order confirmation and "shipped" mails, plus a nightly low-stock warning, written to the `sent_mails` table.
 - Sample data: 5 categories, 36 products with drawn SVG pictures, 25 customers, 80 orders, 60 reviews and 3 discount codes.
 - Single-container image (nginx + PHP 8.4 FPM, uid 1000) with `/app/worker` and a GitHub Actions build workflow.
+- Home page: a "This season's best sellers" block with the four lines that sold the most units in the last 90 days.
