@@ -21,7 +21,7 @@ For local development without Docker, copy `.env.example` to `.env`, run `compos
 
 ## Sign in
 
-- Staff: `staff@alderandember.co.uk`
+- Staff: `staff@alderandember.example`
 - Customer: `claire.bennett@example.com`
 
 Both passwords come from `SEED_PASSWORD` (default `letmein-please`). Staff can open **Staff** in the header to manage orders, products, discount codes and sent mails.

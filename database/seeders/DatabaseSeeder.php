@@ -29,7 +29,7 @@ class DatabaseSeeder extends Seeder
 
         User::create([
             'name' => 'Maya Okafor',
-            'email' => 'staff@alderandember.co.uk',
+            'email' => 'staff@alderandember.example',
             'password' => $passwordHash,
             'is_staff' => true,
         ]);

@@ -18,7 +18,7 @@ return [
     // A variant at or below this level is listed in the nightly stock warning.
     'low_stock_threshold' => 5,
 
-    'staff_email' => 'shop@alderandember.co.uk',
+    'staff_email' => 'shop@alderandember.example',
     'staff_name' => 'Alder & Ember shop',
 
 ];
