@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="The Alder and Ember shop front with a striped awning and a coffee cup in the window">
+<rect width="520" height="360" rx="18" fill="#e9dcc7"/>
+<rect x="0" y="300" width="520" height="60" fill="#c7b294"/>
+<rect x="0" y="300" width="520" height="8" fill="#d8c5a8"/>
+<rect x="52" y="70" width="416" height="232" rx="6" fill="#f6ecd8"/>
+<rect x="40" y="56" width="440" height="22" rx="5" fill="#3f2f24"/>
+<rect x="52" y="78" width="416" height="8" fill="#d9c7ad"/>
+<!-- upper windows -->
+<rect x="92" y="104" width="96" height="72" rx="5" fill="#bcd3dc"/>
+<path d="M140 104v72M92 140h96" stroke="#f6ecd8" stroke-width="5"/>
+<rect x="332" y="104" width="96" height="72" rx="5" fill="#bcd3dc"/>
+<path d="M380 104v72M332 140h96" stroke="#f6ecd8" stroke-width="5"/>
+<!-- sign board -->
+<rect x="212" y="96" width="96" height="36" rx="6" fill="#3f2f24"/>
+<text x="260" y="120" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#f6ecd8">Alder &amp; Ember</text>
+<rect x="212" y="138" width="96" height="6" rx="3" fill="#c25a2a"/>
+<!-- awning -->
+<g>
+  <path d="M64 156h392l22 46H42z" fill="#c25a2a"/>
+  <path d="M112 156h44l-30 46H72zM200 156h44l-30 46H160zM288 156h44l-30 46H248zM376 156h44l-30 46H336z" fill="#f6ecd8"/>
+  <rect x="42" y="200" width="436" height="10" rx="5" fill="#9c4319"/>
+</g>
+<!-- door -->
+<rect x="90" y="220" width="76" height="82" rx="5" fill="#55684c"/>
+<rect x="98" y="228" width="60" height="44" rx="4" fill="#bcd3dc"/>
+<circle cx="152" cy="266" r="4" fill="#e9b46c"/>
+<!-- window -->
+<rect x="196" y="220" width="178" height="82" rx="5" fill="#bcd3dc"/>
+<rect x="202" y="226" width="166" height="70" rx="3" fill="#d6e4e8"/>
+<!-- cup in window -->
+<g transform="translate(242 236)">
+  <path d="M0 26h52l-6 30c-1 6-6 10-12 10H18c-6 0-11-4-12-10z" fill="#f6ecd8"/>
+  <path d="M52 32h6c11 0 18 7 18 16s-7 16-18 16h-4" fill="none" stroke="#f6ecd8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M14 18c-4-5 4-8 0-14M28 18c-4-5 4-8 0-14" fill="none" stroke="#f6ecd8" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+</g>
+<!-- plant in window -->
+<g transform="translate(314 252)">
+  <path d="M14 0c-10 8-14 20-8 34h32c6-14 2-26-8-34-4 6-10 6-16 0z" fill="#55684c"/>
+  <path d="M22 10v26M22 22c-6-4-10-4-14-2M22 18c6-4 10-5 15-3" fill="none" stroke="#7d9171" stroke-width="3" stroke-linecap="round"/>
+  <path d="M4 34h36l-5 18H9z" fill="#c96a3a"/>
+</g>
+<!-- second window/door right -->
+<rect x="392" y="220" width="58" height="82" rx="5" fill="#55684c"/>
+<rect x="400" y="228" width="42" height="44" rx="4" fill="#bcd3dc"/>
+<circle cx="422" cy="292" r="4" fill="#c25a2a"/>
+<!-- plants at the pavement -->
+<g transform="translate(40 272)">
+  <path d="M18 0c-12 10-18 24-14 42h44C52 24 46 10 34 0c-4 8-10 8-16 0z" fill="#6d8263"/>
+  <path d="M26 14v28M26 26c-7-5-12-6-18-4M26 22c7-5 12-6 18-4" fill="none" stroke="#8aa17e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M2 42h48l-6 26H8z" fill="#b98555"/>
+</g>
+<g transform="translate(448 276)">
+  <path d="M18 0c-12 10-18 24-14 42h44C52 24 46 10 34 0c-4 8-10 8-16 0z" fill="#6d8263"/>
+  <path d="M26 14v28M26 26c-7-5-12-6-18-4M26 22c7-5 12-6 18-4" fill="none" stroke="#8aa17e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M2 42h48l-6 26H8z" fill="#b98555"/>
+</g>
+</svg>

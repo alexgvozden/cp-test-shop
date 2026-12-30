@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Illustration">
+<rect width="400" height="300" fill="#f3e8d6"/>
+<circle cx="200" cy="150" r="120" fill="#fbf4e7"/>
+<ellipse cx="200" cy="266" rx="104" ry="12" fill="#3a2a1c" opacity=".10"/>
+  <g>
+    <rect x="156" y="74" width="8" height="42" rx="4" fill="#8d959b"/>
+    <path d="M156 74h20" stroke="#8d959b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M140 118h80" stroke="#8d959b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M140 118l68 0" stroke="#8d959b" stroke-width="8" stroke-linecap="round"/>
+    <rect x="142" y="160" width="116" height="112" rx="10" fill="#e2eef0" stroke="#9fb4b8" stroke-width="3"/>
+    <path d="M150 196h100v66c0 6-4 10-10 10h-80c-6 0-10-4-10-10z" fill="#6b3f24" opacity=".88"/>
+    <rect x="136" y="112" width="128" height="12" rx="6" fill="#8d959b"/>
+    <rect x="136" y="264" width="128" height="14" rx="7" fill="#7c858b"/>
+    <rect x="258" y="162" width="14" height="70" rx="7" fill="#36302c"/>
+    <rect x="252" y="160" width="26" height="16" rx="6" fill="#36302c"/>
+    <rect x="252" y="222" width="26" height="16" rx="6" fill="#36302c"/>
+    <path d="M160 180l28 14M160 200l28 14M160 220l28 14M160 240l28 14" stroke="#ffffff" stroke-width="4" opacity=".3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -121,7 +121,7 @@ class OrderService
             $now = now();
 
             $order = Order::create([
-                'order_number' => 'pending-'.Str::uuid(),
+                'order_number' => 'pending-'.Str::random(24),
                 'user_id' => $user?->id,
                 'email' => $data['email'],
                 'customer_name' => $data['customer_name'],

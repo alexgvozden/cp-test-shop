@@ -2,6 +2,9 @@
 
 namespace App\Providers;
 
+use App\Models\Category;
+use Illuminate\Pagination\Paginator;
+use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -19,6 +22,11 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        Paginator::defaultView('pagination.shop');
+        Paginator::defaultSimpleView('pagination.shop');
+
+        View::composer('layouts.app', function ($view): void {
+            $view->with('navCategories', Category::orderBy('sort_order')->orderBy('name')->get());
+        });
     }
 }

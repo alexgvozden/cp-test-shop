@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Illustration">
+<rect width="400" height="300" fill="#f3e8d6"/>
+<circle cx="200" cy="150" r="120" fill="#fbf4e7"/>
+<ellipse cx="200" cy="266" rx="104" ry="12" fill="#3a2a1c" opacity=".10"/>
+  <g>
+    <rect x="170" y="96" width="60" height="44" rx="10" fill="#3f464b"/>
+    <rect x="180" y="86" width="40" height="14" rx="5" fill="#2e3438"/>
+    <path d="M204 92c14-22 34-32 58-26" fill="none" stroke="#8d959b" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="268" cy="68" r="17" fill="#8a5b34"/>
+    <circle cx="268" cy="68" r="17" fill="none" stroke="#6d4526" stroke-width="3"/>
+    <rect x="166" y="138" width="68" height="116" rx="12" fill="#4b5257"/>
+    <rect x="172" y="146" width="14" height="98" rx="7" fill="#6c757c" opacity=".5"/>
+    <rect x="158" y="252" width="84" height="12" rx="6" fill="#2e3438"/>
+    <rect x="180" y="172" width="40" height="46" rx="6" fill="#3a2d23"/>
+    <path d="M180 178h40" stroke="#6d5a4a" stroke-width="3"/>
+  </g>
+</svg>
