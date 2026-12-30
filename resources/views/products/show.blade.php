@@ -85,6 +85,14 @@
                             @endforeach
                         </select>
                     </div>
+
+                    <div class="brew-tip" id="brew-tip" aria-live="polite">
+                        <div class="brew-tip-head">
+                            <strong>Brew tip</strong>
+                            <span id="brew-tip-for">Pick a grind</span>
+                        </div>
+                        <p id="brew-tip-text">Choose a grind above and we will suggest how to brew it.</p>
+                    </div>
                 @endif
 
                 <div class="form-row form-row-end">
@@ -251,6 +259,36 @@
             if (Number(qty.value) < 1) { qty.value = '1'; }
         });
     }
+})();
+</script>
+@endpush
+
+@push('scripts')
+<script>
+(function () {
+    var grindSelect = document.getElementById('grind');
+    var tipFor = document.getElementById('brew-tip-for');
+    var tipText = document.getElementById('brew-tip-text');
+    var brewTips = {
+        'Whole bean': { text: 'Grind fresh just before brewing: the aromatics start to fade as soon as the bean is broken.' },
+        'Filter': { text: 'A medium grind, about the size of table salt, gives a clean cup in a dripper or filter machine.' },
+        'Cafetière': { text: 'Use a coarse grind like sea salt and steep for four minutes before pressing slowly.' }
+    };
+
+    if (!grindSelect) {
+        return;
+    }
+
+    grindSelect.addEventListener('change', function () {
+        var choice = grindSelect.value;
+        if (choice === '') {
+            tipFor.textContent = 'Pick a grind';
+            tipText.textContent = 'Choose a grind above and we will suggest how to brew it.';
+            return;
+        }
+        tipFor.textContent = choice;
+        tipText.textContent = brewTips[choice].text;
+    });
 })();
 </script>
 @endpush
