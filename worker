@@ -1,0 +1,24 @@
+#!/bin/sh
+set -eu
+
+export APP_STORAGE="${APP_STORAGE:-/data/storage}"
+
+mkdir -p \
+    "$APP_STORAGE/framework/cache/data" \
+    "$APP_STORAGE/framework/sessions" \
+    "$APP_STORAGE/framework/views" \
+    "$APP_STORAGE/logs"
+
+# Make sure the database is ready before taking jobs.
+if [ -d /data ] && [ -w /data ]; then
+    LOCK=/data/.migrate.lock
+else
+    LOCK=/tmp/.migrate.lock
+fi
+flock -w 120 "$LOCK" php artisan shop:setup --no-interaction
+
+# The scheduler queues the nightly stock warning; the queue worker below sends it.
+php artisan schedule:work --no-interaction &
+
+# The queue worker is the main process so the container stops cleanly.
+exec php artisan queue:work database --sleep=1 --tries=3 --no-interaction
