@@ -24,7 +24,7 @@
                                 <span class="discount-code">{{ $discount->code }}</span>
                                 <span class="discount-desc">{{ $discount->description() }}</span>
                                 <span class="status-badge {{ $discount->statusLabel() === 'Active' ? 'status-delivered' : ($discount->statusLabel() === 'Expired' ? 'status-cancelled' : 'status-neutral') }}">{{ $discount->statusLabel() }}</span>
-                                <span class="muted small">Expires {{ $discount->expires_at->format('j M Y') }} · used {{ $discount->used_count }} {{ \Illuminate\Support\Str::plural('time', $discount->used_count) }}</span>
+                                <span class="muted small">Expires {{ $discount->expires_at->format('j M Y') }} · used {{ $discount->used_count }} {{ \Illuminate\Support\Str::plural('time', $discount->used_count) }}@if($discount->max_uses !== null) · limit {{ $discount->max_uses }}@endif</span>
                             </summary>
                             <form method="POST" action="{{ route('staff.discounts.update', $discount) }}" class="stack-form discount-edit-form">
                                 @csrf
@@ -48,6 +48,10 @@
                                     <div class="form-group">
                                         <label class="form-label" for="min-order-{{ $discount->id }}">Smallest order (£)</label>
                                         <input id="min-order-{{ $discount->id }}" type="text" name="min_order" value="{{ old('min_order', cents_to_pounds($discount->min_order_cents)) }}" maxlength="12">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="max-uses-{{ $discount->id }}">Total uses allowed <span class="muted">(blank for no limit)</span></label>
+                                        <input id="max-uses-{{ $discount->id }}" type="number" inputmode="numeric" name="max_uses" min="1" step="1" value="{{ old('max_uses', $discount->max_uses) }}">
                                     </div>
                                     <div class="form-group">
                                         <label class="form-label" for="expires-{{ $discount->id }}">Ends on</label>
@@ -92,6 +96,10 @@
                 <div class="form-group">
                     <label class="form-label" for="new-min-order">Smallest order (£) <span class="muted">(0 for none)</span></label>
                     <input id="new-min-order" type="text" name="min_order" value="{{ old('min_order', '0') }}" maxlength="12">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="new-max-uses">Total uses allowed <span class="muted">(blank for no limit)</span></label>
+                    <input id="new-max-uses" type="number" inputmode="numeric" name="max_uses" min="1" step="1" value="{{ old('max_uses') }}">
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="new-expires">Ends on</label>

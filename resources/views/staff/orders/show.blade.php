@@ -20,6 +20,18 @@
 
     @include('partials.order-details', ['order' => $order])
 
+    <section class="panel">
+        <h2>Customer</h2>
+        <dl class="meta-list">
+            <div><dt>Name</dt><dd>{{ $order->customer_name }}</dd></div>
+            <div><dt>Email</dt><dd>{{ $order->email }}</dd></div>
+            <div><dt>Phone</dt><dd>{{ $order->phone ?: 'Not given' }}</dd></div>
+            <div><dt>Account</dt><dd>{{ $order->user->name }} <span class="muted">({{ $order->user->email }})</span></dd></div>
+            <div><dt>Customer since</dt><dd>{{ $order->user->created_at->format('j F Y') }}</dd></div>
+            <div><dt>Orders placed</dt><dd>{{ $order->user->orders()->count() }}</dd></div>
+        </dl>
+    </section>
+
     <div class="staff-columns">
         <section class="panel">
             <h2>Change status</h2>

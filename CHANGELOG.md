@@ -16,3 +16,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Single-container image (nginx + PHP 8.4 FPM, uid 1000) with `/app/worker` and a GitHub Actions build workflow.
 - Home page: a "This season's best sellers" block with the four lines that sold the most units in the last 90 days.
 - Product pages: a brew tip card that changes with the grind chosen for coffee.
+- Staff admin: a customer panel on each order page (account, customer since, orders placed) and a total uses limit on discount codes.
