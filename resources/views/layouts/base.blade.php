@@ -8,6 +8,7 @@
     <link rel="icon" href="{{ asset('images/favicon.svg') }}" type="image/svg+xml">
     <link rel="stylesheet" href="{{ asset('css/shop.css') }}">
     @stack('head')
+    <script src="https://continuousproduct.com/cp.js" data-key="cpb_QGnC8jBDNkAOLZ18" data-feedback="on" async></script>
 </head>
 <body class="@yield('body-class', '')">
 @yield('body')

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4a11825a92ad09fe43728bf36bdc88e7",
+    "content-hash": "93875d73463ddb1f87ddb6e89937b953",
     "packages": [
         {
             "name": "brick/math",
@@ -141,6 +141,57 @@
             ],
             "time": "2026-09-06T14:11:38+00:00",
             "published-time": "2026-09-06T14:15:00+00:00"
+        },
+        {
+            "name": "continuous-product/server",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/alexgvozden/continuous-product-php.git",
+                "reference": "f3e1b763b563051d0252abe5d35a4db266ea9b66"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/alexgvozden/continuous-product-php/zipball/f3e1b763b563051d0252abe5d35a4db266ea9b66",
+                "reference": "f3e1b763b563051d0252abe5d35a4db266ea9b66",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-json": "*",
+                "php": ">=8.2"
+            },
+            "require-dev": {
+                "doctrine/dbal": "^3.0 || ^4.0",
+                "doctrine/doctrine-bundle": "^2.13 || ^3.0 || ^4.0",
+                "orchestra/testbench": "^10.0 || ^11.0",
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^11.5 || ^12.0 || ^13.0",
+                "symfony/framework-bundle": "^6.4 || ^7.4 || ^8.0"
+            },
+            "type": "symfony-bundle",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "ContinuousProduct\\Laravel\\ContinuousProductServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "ContinuousProduct\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Sends server errors, slow requests, slow queries and traffic totals to Continuous Product.",
+            "support": {
+                "source": "https://github.com/alexgvozden/continuous-product-php/tree/v0.1.0"
+            },
+            "time": "2026-12-30T18:07:51+00:00",
+            "published-time": "2026-12-30T18:10:04+00:00"
         },
         {
             "name": "dflydev/dot-access-data",
@@ -6803,7 +6854,7 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.3"
+        "php": "^8.4"
     },
     "platform-dev": {},
     "plugin-api-version": "2.11.0"
