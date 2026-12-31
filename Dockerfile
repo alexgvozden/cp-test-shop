@@ -38,6 +38,7 @@ LABEL cp-try=1
 
 ARG RELEASE=dev
 ENV RELEASE=${RELEASE} \
+    CP_RELEASE=${RELEASE} \
     APP_ENV=production \
     APP_DEBUG=false \
     LOG_CHANNEL=stderr \
