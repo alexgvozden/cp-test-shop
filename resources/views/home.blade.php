@@ -77,6 +77,34 @@
     </div>
 </section>
 
+@if($bestSellers['products']->isNotEmpty())
+<section class="container section">
+    <div class="section-head">
+        <div>
+            <p class="eyebrow">Spring favourites</p>
+            <h2>This season's best sellers</h2>
+        </div>
+        <a class="text-link" href="{{ route('shop.index', ['sort' => 'featured']) }}">Shop all favourites &rarr;</a>
+    </div>
+    <div class="best-seller-intro">
+        <img src="{{ asset('images/best-sellers.svg') }}" alt="Coffee bags and tea tins lined up on a wooden shelf" width="160" height="116" loading="lazy">
+        <p>
+            @php
+                $topSeller = $bestSellers['products']->first();
+                $topSellerUnits = $bestSellers['units'][$topSeller->id] ?? 0;
+            @endphp
+            <strong>Top seller this season:</strong> {{ $topSeller->name }} &mdash; {{ $topSellerUnits }} sold in the last 90 days.
+            The four lines below are the ones our customers have been reaching for most.
+        </p>
+    </div>
+    <div class="product-grid">
+        @foreach($bestSellers['products'] as $product)
+            @include('partials.product-card', ['product' => $product])
+        @endforeach
+    </div>
+</section>
+@endif
+
 @if($featured->isNotEmpty())
 <section class="section section-tint">
     <div class="container">

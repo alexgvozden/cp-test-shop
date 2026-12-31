@@ -972,6 +972,74 @@ form legend {
     vertical-align: middle;
 }
 
+/* Brew tip on product pages */
+.brew-tip {
+    background: var(--paper-deep);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-small);
+    padding: 12px 14px;
+    margin-bottom: 18px;
+}
+
+.brew-tip-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 4px;
+}
+
+.brew-tip-head span {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+.brew-tip p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+
+/* Best sellers on the home page */
+.best-seller-intro {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 20px 14px 14px;
+    margin-bottom: 20px;
+}
+
+.best-seller-intro img {
+    flex: 0 0 auto;
+    width: 160px;
+    height: 116px;
+    border-radius: var(--radius-small);
+    background: var(--paper-deep);
+}
+
+.best-seller-intro p {
+    margin: 0;
+    color: var(--ink-soft);
+}
+
+@media (max-width: 640px) {
+    .best-seller-intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .best-seller-intro img {
+        width: 100%;
+        height: auto;
+    }
+}
+
 /* Story band */
 .story-band {
     display: grid;

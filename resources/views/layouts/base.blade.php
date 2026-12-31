@@ -12,5 +12,6 @@
 </head>
 <body class="@yield('body-class', '')">
 @yield('body')
+@stack('scripts')
 </body>
 </html>

@@ -9,7 +9,7 @@ use Illuminate\Support\Carbon;
 class DiscountCode extends Model
 {
     protected $fillable = [
-        'code', 'type', 'value', 'min_order_cents', 'expires_at', 'is_active', 'used_count',
+        'code', 'type', 'value', 'min_order_cents', 'max_uses', 'expires_at', 'is_active', 'used_count',
     ];
 
     protected function casts(): array
@@ -17,6 +17,7 @@ class DiscountCode extends Model
         return [
             'value' => 'integer',
             'min_order_cents' => 'integer',
+            'max_uses' => 'integer',
             'expires_at' => 'datetime',
             'is_active' => 'boolean',
             'used_count' => 'integer',

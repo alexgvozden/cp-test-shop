@@ -57,10 +57,13 @@ class DiscountController extends Controller
             'type' => ['required', Rule::in(['percent', 'fixed'])],
             'value' => ['required', 'string', 'max:12'],
             'min_order' => ['nullable', 'string', 'max:12'],
+            'max_uses' => ['nullable', 'integer', 'min:1', 'max:100000'],
             'expires_at' => ['required', 'date'],
             'is_active' => ['nullable', 'boolean'],
         ], [
             'code.regex' => 'Use letters, numbers, dashes or underscores only.',
+            'max_uses.integer' => 'Enter a whole number of uses, or leave it blank for no limit.',
+            'max_uses.min' => 'Enter at least 1 use, or leave it blank for no limit.',
         ]);
 
         $code = strtoupper(trim($data['code']));
